@@ -22,6 +22,4 @@ function divide(a, b) {
   return a / b;
 }
 
-const unused = 42;
-
 module.exports = { add, subtract, multiply, divide };
